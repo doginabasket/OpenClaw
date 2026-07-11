@@ -1,0 +1,23 @@
+
+
+For the Pair Extraordinaire badge to appear:
+• You need to merge a pull request (PR) where the commit includes a verified co-author.
+• The co-author’s email must be linked to their GitHub account.
+• The commit must be signed and verified for both you and the co-author (GitHub recognizes verified contributions).
+• The PR should be merged into the default branch (usually main or master) — merging into other branches may not count.
+
+❗ Common Reasons Why It Doesn’t Show:
+
+1️⃣ You added the co-author using Co-authored-by:
+But their GitHub-linked email was incorrect or unverified.
+
+2️⃣ The commit didn’t have a verified signature (GPG or GitHub verified email).
+
+3️⃣ You merged into a branch other than the default/main branch.
+
+4️⃣ The badge system may take a little while to update on your profile (it’s not always instant).
+
+✅ How to Check:
+• Double-check your commit’s co-author email and verification badge on GitHub.
+• Confirm it’s merged into your default branch.
+• Wait a few hours and refresh your Achievements tab.
